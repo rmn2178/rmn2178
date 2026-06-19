@@ -21,6 +21,8 @@
 * 💬 **Ask Me About:** Building offline AI systems with Ollama, fine-tuning local open-source models (Llama, Qwen), and developing local retrieval tools.
 * ⚡ **Fun Fact:** I once trained a self-learning Flappy Bird AI using neural networks that completely adapts to the game's algorithm and easily outperforms human players!
 
+---
+
 ## 💻 Tech Stack
 
 <details open>
@@ -47,49 +49,7 @@
 <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white" /> 
 </details>
 
-<details open>
-<summary><b>Backend & Databases</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" /> 
-<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" /> 
-<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" /> 
-<img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" /> 
-<img src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" /> 
-<img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" /> 
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" /> 
-<img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" /> 
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" /> 
-<img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" /> 
-<img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" />
-</details>
-
-<details open>
-<summary><b>Frontend</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" /> 
-<img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" /> 
-<img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" /> 
-<img src="https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white" /> 
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" /> 
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" /> 
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" /> 
-</details>
-
-<details open>
-<summary><b>Cloud, Tools & Design</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" /> 
-<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" /> 
-<img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" /> 
-<img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" /> 
-<img src="https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white" /> 
-<img src="https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white" /> 
-<img src="https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white" /> 
-<img src="https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white" /> 
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" /> 
-</details>
-
-<br/>
+---
 
 ## 📊 Analytics & Stats
 
@@ -102,44 +62,90 @@
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rmn2178&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
 </div>
 
-<br/>
+---
 
-## 🏆 GitHub Trophies & Achievements
+## 🎨 Projects & Code Visuals
 
-Celebrate your GitHub milestones and contributions!
+I removed the trophies section and replaced it with a showcase of recent projects and visuals that highlight code and outputs. Below you can find a short visual preview and instructions to run them locally.
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rmn2178&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=1&column=6" alt="GitHub Trophies" />
-</div>
+### 🧩 Joke Generator (joke-generator.py)
+A small script that fetches jokes from public APIs and prints them to the console. It's included in this repo as `joke-generator.py`.
 
-<details>
-<summary><b>📈 Trophy Information</b></summary>
-<br/>
-These trophies represent various GitHub achievements:
-  
-- 🏆 **Multitasker** - Created repositories in multiple languages
-- 🏆 **Pull Request Pro** - Successfully merged multiple pull requests  
-- 🏆 **Collaborator** - Contributed to repositories across different owners
-- 🏆 **Follower** - Built an impressive follower count
-- 🏆 **Star Gazer** - Maintained highly-starred repositories
-- 🏆 **Quickdraw** - Responded quickly to issues
+Quick preview (core snippet):
 
-**Theme:** Radical | **Styling:** With Frame & Background
+```python
+# joke-generator.py (snippet)
+from joke_generator import JokeGenerator
 
-For more info, visit: [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy)
+def main():
+    generator = JokeGenerator()
+    joke = generator.get_random_joke('random')
+    if joke:
+        print(joke)
 
-</details>
+if __name__ == '__main__':
+    main()
+```
 
-<br/>
+Full file: https://github.com/rmn2178/rmn2178/blob/main/joke-generator.py
 
-<div align="center">
+Preview the output locally (example):
 
-### 🔝 Top Contributed Repo
-<img src="https://github-contributor-stats.vercel.app/api?username=rmn2178&limit=5&theme=radical&combine_all_yearly_contributions=true" />
+```
+$ python3 joke-generator.py
+============================================================
+🎭 RANDOM JOKE GENERATOR 🎭
+============================================================
+Joke #1 (Source: JOKEAPI)
+------------------------------------------------------------
+[Programming]
 
-</div>
+Why do programmers prefer dark mode?
 
-<hr/>
+... Because light attracts bugs.
+```
+
+
+### 🖼️ Visuals & Screenshots
+- Code snippet previews are embedded above. If you'd like image screenshots or GIFs of the script running, push them into a new `assets/` directory and they'll render here automatically. Example paths:
+  - assets/joke-run.gif
+  - assets/joke-code.png
+
+To add a visual, you can upload a file to the repository and include it like:
+
+```markdown
+![Joke generator running](assets/joke-run.gif)
+```
+
+---
+
+## 🚀 How to run
+
+1. Clone the repo
+
+```bash
+git clone https://github.com/rmn2178/rmn2178.git
+cd rmn2178
+```
+
+2. Install dependencies (example)
+
+```bash
+python3 -m pip install requests
+```
+
+3. Run the joke generator
+
+```bash
+python3 joke-generator.py
+```
+
+---
+
+## 📁 Other Projects
+- See the repository for other scripts and notebooks. I usually add an `assets/` folder with screenshots for any visualized outputs.
+
+---
 
 <div align="center">
   <i>"Every great AI system was once just an ambitious idea. Keep building!" 🚀</i>
