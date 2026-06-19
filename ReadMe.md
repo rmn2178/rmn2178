@@ -65,48 +65,6 @@
 ---
 
 
-
-### 🖼️ Visuals & Screenshots
-- Code snippet previews are embedded above. If you'd like image screenshots or GIFs of the script running, push them into a new `assets/` directory and they'll render here automatically. Example paths:
-  - assets/joke-run.gif
-  - assets/joke-code.png
-
-To add a visual, you can upload a file to the repository and include it like:
-
-```markdown
-![Joke generator running](assets/joke-run.gif)
-```
-
----
-
-## 🚀 How to run
-
-1. Clone the repo
-
-```bash
-git clone https://github.com/rmn2178/rmn2178.git
-cd rmn2178
-```
-
-2. Install dependencies (example)
-
-```bash
-python3 -m pip install requests
-```
-
-3. Run the joke generator
-
-```bash
-python3 joke-generator.py
-```
-
----
-
-## 📁 Other Projects
-- See the repository for other scripts and notebooks. I usually add an `assets/` folder with screenshots for any visualized outputs.
-
----
-
 <div align="center">
   <i>"Every great AI system was once just an ambitious idea. Keep building!" 🚀</i>
 <br><br>
