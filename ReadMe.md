@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Gokul!%20%F0%9F%91%8B&fontSize=50&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agentic%20Workflows%20%7C%20Local-First%20Systems&descAlignY=55&descAlign=62" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Gokul!%20%F0%9F%91%8B&fontSize=50&animation=fadeIn&fontAlignY=38&fontColor=white" width="100%" />
   
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=007EC6&center=true&vCenter=true&width=600&height=40&lines=Crafting+Local-First+AI+Systems;Building+Multi-Agent+Workflows;Scaling+Reproducible+ML+Pipelines;Full-Stack+Developer+%26+Researcher" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=007EC6&center=true&vCenter=true&width=600&height=40&lines=Crafting+Local-First+AI+Systems;Building+Accessible+Web+Experiences;Optimizing+Neural+Networks+for+Efficiency" />
   </a>
 </div>
 
@@ -104,11 +104,31 @@
 
 <br/>
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Trophies & Achievements
+
+Celebrate your GitHub milestones and contributions!
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rmn2178&theme=radical&no-frame=false&no-bg=false&margin-w=4" />
+  <img src="https://github-profile-trophy.vercel.app/?username=rmn2178&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=1&column=6" alt="GitHub Trophies" />
 </div>
+
+<details>
+<summary><b>📈 Trophy Information</b></summary>
+<br/>
+These trophies represent various GitHub achievements:
+  
+- 🏆 **Multitasker** - Created repositories in multiple languages
+- 🏆 **Pull Request Pro** - Successfully merged multiple pull requests  
+- 🏆 **Collaborator** - Contributed to repositories across different owners
+- 🏆 **Follower** - Built an impressive follower count
+- 🏆 **Star Gazer** - Maintained highly-starred repositories
+- 🏆 **Quickdraw** - Responded quickly to issues
+
+**Theme:** Radical | **Styling:** With Frame & Background
+
+For more info, visit: [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy)
+
+</details>
 
 <br/>
 
