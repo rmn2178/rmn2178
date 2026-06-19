@@ -64,46 +64,6 @@
 
 ---
 
-## 🎨 Projects & Code Visuals
-
-I removed the trophies section and replaced it with a showcase of recent projects and visuals that highlight code and outputs. Below you can find a short visual preview and instructions to run them locally.
-
-### 🧩 Joke Generator (joke-generator.py)
-A small script that fetches jokes from public APIs and prints them to the console. It's included in this repo as `joke-generator.py`.
-
-Quick preview (core snippet):
-
-```python
-# joke-generator.py (snippet)
-from joke_generator import JokeGenerator
-
-def main():
-    generator = JokeGenerator()
-    joke = generator.get_random_joke('random')
-    if joke:
-        print(joke)
-
-if __name__ == '__main__':
-    main()
-```
-
-Full file: https://github.com/rmn2178/rmn2178/blob/main/joke-generator.py
-
-Preview the output locally (example):
-
-```
-$ python3 joke-generator.py
-============================================================
-🎭 RANDOM JOKE GENERATOR 🎭
-============================================================
-Joke #1 (Source: JOKEAPI)
-------------------------------------------------------------
-[Programming]
-
-Why do programmers prefer dark mode?
-
-... Because light attracts bugs.
-```
 
 
 ### 🖼️ Visuals & Screenshots
