@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Core Engineering Domains">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+      .p1 { animation: blinkDot 2.8s ease-in-out infinite; }
+      .p2 { animation: blinkDot 2.8s ease-in-out 0.7s infinite; }
+      .p3 { animation: blinkDot 2.8s ease-in-out 1.4s infinite; }
+      .p4 { animation: blinkDot 2.8s ease-in-out 2.1s infinite; }
+      @keyframes blinkDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="220" rx="12" fill="#0A0A0A" stroke="#262626" stroke-width="1.5"/>
+
+  <!-- Card 1 -->
+  <g transform="translate(22, 22)">
+    <rect width="272" height="176" rx="10" fill="#121212" stroke="#2A2A2A" stroke-width="1"/>
+    <circle class="p1" cx="24" cy="28" r="4" fill="#FFFFFF"/>
+    <text x="38" y="32" fill="#8A8A8A" font-size="11" letter-spacing="1.8" class="mono">01 // CRYPTOGRAPHY</text>
+    <line x1="20" y1="48" x2="252" y2="48" stroke="#222222" stroke-width="1"/>
+    <!-- Lock Vector Icon -->
+    <rect x="20" y="66" width="18" height="14" rx="2.5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <path d="M 24 66 L 24 61 A 5 5 0 0 1 34 61 L 34 66" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="48" y="78" fill="#FFFFFF" font-size="15" font-weight="700" class="sans">Privacy &amp; E2EE</text>
+    <text x="20" y="108" fill="#A3A3A3" font-size="12.5" class="sans">End-to-end encrypted chat,</text>
+    <text x="20" y="126" fill="#A3A3A3" font-size="12.5" class="sans">AES-256-GCM vaults &amp; zero-trust</text>
+    <text x="20" y="144" fill="#A3A3A3" font-size="12.5" class="sans">single-binary proxy gateways.</text>
+    <text x="20" y="164" fill="#666666" font-size="10.5" letter-spacing="1" class="mono">NOSIH-PAIR · CAZNSOS</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(316, 22)">
+    <rect width="272" height="176" rx="10" fill="#121212" stroke="#2A2A2A" stroke-width="1"/>
+    <circle class="p2" cx="24" cy="28" r="4" fill="#E5E5E5"/>
+    <text x="38" y="32" fill="#8A8A8A" font-size="11" letter-spacing="1.8" class="mono">02 // WEB3 &amp; TRUST</text>
+    <line x1="20" y1="48" x2="252" y2="48" stroke="#222222" stroke-width="1"/>
+    <!-- Chain Nodes Icon -->
+    <polygon points="29,59 38,64 38,74 29,79 20,74 20,64" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="48" y="78" fill="#FFFFFF" font-size="15" font-weight="700" class="sans">Decentralized Auth</text>
+    <text x="20" y="108" fill="#A3A3A3" font-size="12.5" class="sans">Zero-PII credential verification,</text>
+    <text x="20" y="126" fill="#A3A3A3" font-size="12.5" class="sans">immutable land registries &amp; OSS</text>
+    <text x="20" y="144" fill="#A3A3A3" font-size="12.5" class="sans">governance on Polygon + IPFS.</text>
+    <text x="20" y="164" fill="#666666" font-size="10.5" letter-spacing="1" class="mono">NOSIH-secure · CERT · NOSIH</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(610, 22)">
+    <rect width="272" height="176" rx="10" fill="#121212" stroke="#2A2A2A" stroke-width="1"/>
+    <circle class="p3" cx="24" cy="28" r="4" fill="#D4D4D4"/>
+    <text x="38" y="32" fill="#8A8A8A" font-size="11" letter-spacing="1.8" class="mono">03 // ENGINEERING</text>
+    <line x1="20" y1="48" x2="252" y2="48" stroke="#222222" stroke-width="1"/>
+    <!-- Rotor / Axis Icon -->
+    <circle cx="29" cy="69" r="9" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <line x1="20" y1="69" x2="38" y2="69" stroke="#FFFFFF" stroke-width="1.4"/>
+    <line x1="29" y1="60" x2="29" y2="78" stroke="#FFFFFF" stroke-width="1.4"/>
+    <text x="48" y="78" fill="#FFFFFF" font-size="15" font-weight="700" class="sans">Aerospace &amp; Desktop</text>
+    <text x="20" y="108" fill="#A3A3A3" font-size="12.5" class="sans">Deterministic drone propulsion</text>
+    <text x="20" y="126" fill="#A3A3A3" font-size="12.5" class="sans">modeling, local API gateways &amp;</text>
+    <text x="20" y="144" fill="#A3A3A3" font-size="12.5" class="sans">native desktop workspaces.</text>
+    <text x="20" y="164" fill="#666666" font-size="10.5" letter-spacing="1" class="mono">xcopter_Calc · credit_api</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(904, 22)">
+    <rect width="274" height="176" rx="10" fill="#121212" stroke="#2A2A2A" stroke-width="1"/>
+    <circle class="p4" cx="24" cy="28" r="4" fill="#A3A3A3"/>
+    <text x="38" y="32" fill="#8A8A8A" font-size="11" letter-spacing="1.8" class="mono">04 // AI &amp; MOBILE</text>
+    <line x1="20" y1="48" x2="254" y2="48" stroke="#222222" stroke-width="1"/>
+    <!-- Spark / Grid Icon -->
+    <rect x="20" y="60" width="8" height="8" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="31" y="60" width="8" height="8" rx="1.5" fill="none" stroke="#8A8A8A" stroke-width="1.5"/>
+    <rect x="20" y="71" width="8" height="8" rx="1.5" fill="none" stroke="#8A8A8A" stroke-width="1.5"/>
+    <rect x="31" y="71" width="8" height="8" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="48" y="78" fill="#FFFFFF" font-size="15" font-weight="700" class="sans">Agents, ML &amp; Apps</text>
+    <text x="20" y="108" fill="#A3A3A3" font-size="12.5" class="sans">Multi-agent orchestration, RAG</text>
+    <text x="20" y="126" fill="#A3A3A3" font-size="12.5" class="sans">pipelines, RL training &amp; sleek</text>
+    <text x="20" y="144" fill="#A3A3A3" font-size="12.5" class="sans">monochrome mobile experiences.</text>
+    <text x="20" y="164" fill="#666666" font-size="10.5" letter-spacing="1" class="mono">AGENTIC_WEB · MonoTodo v5</text>
+  </g>
+</svg>
